@@ -1,0 +1,5 @@
+# 忽略本机依赖、构建产物和调试输出。
+node_modules/
+dist/
+*.local
+*.log

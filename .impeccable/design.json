@@ -1,0 +1,370 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-28T03:17:45.627Z",
+  "title": "方寸练习室设计系统",
+  "extensions": {
+    "colorMeta": {
+      "primary": {
+        "role": "primary",
+        "displayName": "酸绿",
+        "tonalRamp": [
+          "oklch(15% 0.041 119)",
+          "oklch(26% 0.077 119)",
+          "oklch(38% 0.111 119)",
+          "oklch(50% 0.133 119)",
+          "oklch(62% 0.148 119)",
+          "oklch(74% 0.126 119)",
+          "oklch(85% 0.087 119)",
+          "oklch(95% 0.041 119)"
+        ]
+      },
+      "primary-hover": {
+        "role": "primary",
+        "displayName": "酸绿悬停",
+        "tonalRamp": [
+          "oklch(15% 0.030 118)",
+          "oklch(26% 0.056 118)",
+          "oklch(38% 0.081 118)",
+          "oklch(50% 0.097 118)",
+          "oklch(62% 0.108 118)",
+          "oklch(74% 0.092 118)",
+          "oklch(85% 0.064 118)",
+          "oklch(95% 0.030 118)"
+        ]
+      },
+      "lime-ink": {
+        "role": "primary",
+        "displayName": "酸绿按钮深字",
+        "tonalRamp": [
+          "oklch(15% 0.014 120)",
+          "oklch(26% 0.027 120)",
+          "oklch(38% 0.039 120)",
+          "oklch(50% 0.046 120)",
+          "oklch(62% 0.051 120)",
+          "oklch(74% 0.044 120)",
+          "oklch(85% 0.030 120)",
+          "oklch(95% 0.014 120)"
+        ]
+      },
+      "violet": {
+        "role": "secondary",
+        "displayName": "浅紫",
+        "tonalRamp": [
+          "oklch(15% 0.032 296)",
+          "oklch(26% 0.059 296)",
+          "oklch(38% 0.085 296)",
+          "oklch(50% 0.102 296)",
+          "oklch(62% 0.113 296)",
+          "oklch(74% 0.096 296)",
+          "oklch(85% 0.067 296)",
+          "oklch(95% 0.032 296)"
+        ]
+      },
+      "violet-hover": {
+        "role": "secondary",
+        "displayName": "浅紫悬停",
+        "tonalRamp": [
+          "oklch(15% 0.020 298)",
+          "oklch(26% 0.038 298)",
+          "oklch(38% 0.055 298)",
+          "oklch(50% 0.065 298)",
+          "oklch(62% 0.073 298)",
+          "oklch(74% 0.062 298)",
+          "oklch(85% 0.043 298)",
+          "oklch(95% 0.020 298)"
+        ]
+      },
+      "violet-faint": {
+        "role": "secondary",
+        "displayName": "淡紫选中底",
+        "tonalRamp": [
+          "oklch(15% 0.012 297)",
+          "oklch(26% 0.023 297)",
+          "oklch(38% 0.033 297)",
+          "oklch(50% 0.040 297)",
+          "oklch(62% 0.044 297)",
+          "oklch(74% 0.038 297)",
+          "oklch(85% 0.026 297)",
+          "oklch(95% 0.012 297)"
+        ]
+      },
+      "ink": {
+        "role": "secondary",
+        "displayName": "浅紫按钮深字",
+        "tonalRamp": [
+          "oklch(15% 0.011 300)",
+          "oklch(26% 0.020 300)",
+          "oklch(38% 0.029 300)",
+          "oklch(50% 0.034 300)",
+          "oklch(62% 0.038 300)",
+          "oklch(74% 0.033 300)",
+          "oklch(85% 0.023 300)",
+          "oklch(95% 0.011 300)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "石墨页面",
+        "tonalRamp": [
+          "oklch(15% 0.003 294)",
+          "oklch(26% 0.005 294)",
+          "oklch(38% 0.008 294)",
+          "oklch(50% 0.009 294)",
+          "oklch(62% 0.010 294)",
+          "oklch(74% 0.009 294)",
+          "oklch(85% 0.006 294)",
+          "oklch(95% 0.003 294)"
+        ]
+      },
+      "panel": {
+        "role": "neutral",
+        "displayName": "石墨面板",
+        "tonalRamp": [
+          "oklch(15% 0.004 292)",
+          "oklch(26% 0.007 292)",
+          "oklch(38% 0.010 292)",
+          "oklch(50% 0.012 292)",
+          "oklch(62% 0.014 292)",
+          "oklch(74% 0.012 292)",
+          "oklch(85% 0.008 292)",
+          "oklch(95% 0.004 292)"
+        ]
+      },
+      "panel-deep": {
+        "role": "neutral",
+        "displayName": "石墨侧栏",
+        "tonalRamp": [
+          "oklch(15% 0.003 293)",
+          "oklch(26% 0.006 293)",
+          "oklch(38% 0.009 293)",
+          "oklch(50% 0.011 293)",
+          "oklch(62% 0.012 293)",
+          "oklch(74% 0.010 293)",
+          "oklch(85% 0.007 293)",
+          "oklch(95% 0.003 293)"
+        ]
+      },
+      "panel-raised": {
+        "role": "neutral",
+        "displayName": "石墨悬停",
+        "tonalRamp": [
+          "oklch(15% 0.006 293)",
+          "oklch(26% 0.011 293)",
+          "oklch(38% 0.016 293)",
+          "oklch(50% 0.019 293)",
+          "oklch(62% 0.021 293)",
+          "oklch(74% 0.018 293)",
+          "oklch(85% 0.012 293)",
+          "oklch(95% 0.006 293)"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "石墨细线",
+        "tonalRamp": [
+          "oklch(15% 0.006 296)",
+          "oklch(26% 0.012 296)",
+          "oklch(38% 0.017 296)",
+          "oklch(50% 0.021 296)",
+          "oklch(62% 0.023 296)",
+          "oklch(74% 0.020 296)",
+          "oklch(85% 0.014 296)",
+          "oklch(95% 0.006 296)"
+        ]
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "正文浅色",
+        "tonalRamp": [
+          "oklch(15% 0.004 304)",
+          "oklch(26% 0.007 304)",
+          "oklch(38% 0.010 304)",
+          "oklch(50% 0.013 304)",
+          "oklch(62% 0.014 304)",
+          "oklch(74% 0.012 304)",
+          "oklch(85% 0.008 304)",
+          "oklch(95% 0.004 304)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "辅助灰紫",
+        "tonalRamp": [
+          "oklch(15% 0.007 298)",
+          "oklch(26% 0.014 298)",
+          "oklch(38% 0.020 298)",
+          "oklch(50% 0.023 298)",
+          "oklch(62% 0.026 298)",
+          "oklch(74% 0.022 298)",
+          "oklch(85% 0.015 298)",
+          "oklch(95% 0.007 298)"
+        ]
+      },
+      "amber": {
+        "role": "tertiary",
+        "displayName": "等待琥珀",
+        "tonalRamp": [
+          "oklch(15% 0.025 75)",
+          "oklch(26% 0.047 75)",
+          "oklch(38% 0.068 75)",
+          "oklch(50% 0.082 75)",
+          "oklch(62% 0.091 75)",
+          "oklch(74% 0.077 75)",
+          "oklch(85% 0.054 75)",
+          "oklch(95% 0.025 75)"
+        ]
+      },
+      "danger": {
+        "role": "tertiary",
+        "displayName": "错误浅红",
+        "tonalRamp": [
+          "oklch(15% 0.023 16)",
+          "oklch(26% 0.044 16)",
+          "oklch(38% 0.063 16)",
+          "oklch(50% 0.076 16)",
+          "oklch(62% 0.084 16)",
+          "oklch(74% 0.071 16)",
+          "oklch(85% 0.050 16)",
+          "oklch(95% 0.023 16)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "计时读数",
+        "purpose": "用于计时器的主要时间读数，以等宽数字保持对齐。"
+      },
+      "headline": {
+        "displayName": "页面标题",
+        "purpose": "区分速拧练习、历史记录和设备兼容三个工作区。"
+      },
+      "title": {
+        "displayName": "分区标题",
+        "purpose": "用于各训练面板的名称。"
+      },
+      "body": {
+        "displayName": "正文",
+        "purpose": "用于页面说明、兼容清单和输入控件。"
+      },
+      "label": {
+        "displayName": "数据标签",
+        "purpose": "说明训练阶段、次数和转速读数。"
+      }
+    },
+    "shadows": [
+      {
+        "name": "sticker-inset",
+        "value": "inset 0 1px 1px #ffffff6b, inset 0 -1px 1px #11111154",
+        "purpose": "为贴片上下边缘提供细微的高光和阴影。"
+      }
+    ],
+    "motion": [
+      {
+        "name": "control-color",
+        "value": "150ms ease",
+        "purpose": "按钮背景、边框和文字的状态过渡。"
+      },
+      {
+        "name": "reduced-motion",
+        "value": "0.01ms",
+        "purpose": "响应系统的减少动态效果设置。"
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "narrow-desktop",
+        "value": "1120px"
+      },
+      {
+        "name": "top-navigation",
+        "value": "900px"
+      },
+      {
+        "name": "single-column",
+        "value": "650px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "训练按钮",
+      "kind": "button",
+      "refersTo": "button-training",
+      "description": "用于应用本轮打乱。",
+      "html": "<button class=\"ds-training\" type=\"button\">应用打乱<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg></button>",
+      "css": "/* 按钮尺寸、状态和动效来自练习界面。 */\n.ds-training { display: inline-flex; box-sizing: border-box; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 8px 15px; border: 1px solid transparent; border-radius: 8px; cursor: pointer; white-space: nowrap; font: 700 14px/1.55 var(--body-font, 'Space Grotesk Variable', 'Microsoft YaHei UI', 'PingFang SC', sans-serif); transition: background-color 150ms, border-color 150ms, color 150ms; width: 100%; justify-content: space-between; color: #222909; background: var(--lime, #def67e); }\n.ds-training svg { width: 18px; height: 18px; flex: none; }\n.ds-training:hover:not(:disabled) { background: #edffab; }\n.ds-training:disabled { opacity: .55; cursor: not-allowed; }\n.ds-training:focus-visible { outline: 2px solid var(--violet, #c5afff); outline-offset: 4px; }\n@media (prefers-reduced-motion: reduce) { .ds-training { transition-duration: .01ms; } }"
+    },
+    {
+      "name": "设备按钮",
+      "kind": "button",
+      "refersTo": "button-device",
+      "description": "用于连接蓝牙设备。",
+      "html": "<button class=\"ds-device\" type=\"button\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6.5 6.5 11 11L12 23V1l5.5 5.5-11 11\"/></svg>连接魔方</button>",
+      "css": "/* 按钮尺寸、状态和动效来自练习界面。 */\n.ds-device { display: inline-flex; box-sizing: border-box; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 8px 15px; border: 1px solid transparent; border-radius: 8px; cursor: pointer; white-space: nowrap; font: 700 14px/1.55 var(--body-font, 'Space Grotesk Variable', 'Microsoft YaHei UI', 'PingFang SC', sans-serif); transition: background-color 150ms, border-color 150ms, color 150ms; color: var(--ink, #181124); background: var(--violet, #c5afff); }\n.ds-device svg { width: 18px; height: 18px; flex: none; }\n.ds-device:hover:not(:disabled) { background: #dacbff; }\n.ds-device:disabled { opacity: .55; cursor: not-allowed; }\n.ds-device:focus-visible { outline: 2px solid var(--violet, #c5afff); outline-offset: 4px; }\n@media (prefers-reduced-motion: reduce) { .ds-device { transition-duration: .01ms; } }"
+    },
+    {
+      "name": "描边按钮",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "用于生成新打乱等次级动作。",
+      "html": "<button class=\"ds-outline\" type=\"button\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m18 14 4 4-4 4\"/><path d=\"m18 2 4 4-4 4\"/><path d=\"M2 18h2.038a4 4 0 0 0 3.282-1.714l5.36-8.572A4 4 0 0 1 15.962 6H22\"/><path d=\"M2 6h2.028a4 4 0 0 1 3.296 1.756L8.6 9.7\"/><path d=\"M22 18h-6.041a4 4 0 0 1-3.3-1.8l-1.148-1.75\"/></svg>新打乱</button>",
+      "css": "/* 按钮尺寸、状态和动效来自练习界面。 */\n.ds-outline { display: inline-flex; box-sizing: border-box; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 8px 15px; border: 1px solid transparent; border-radius: 8px; cursor: pointer; white-space: nowrap; font: 700 14px/1.55 var(--body-font, 'Space Grotesk Variable', 'Microsoft YaHei UI', 'PingFang SC', sans-serif); transition: background-color 150ms, border-color 150ms, color 150ms; color: var(--text, #f4f0fa); background: var(--panel, #1a1920); border-color: var(--rule, #34313e); }\n.ds-outline svg { width: 18px; height: 18px; flex: none; }\n.ds-outline:hover:not(:disabled) { background: var(--panel-raised, #23212c); border-color: var(--violet, #c5afff); }\n.ds-outline:disabled { opacity: .55; cursor: not-allowed; }\n.ds-outline:focus-visible { outline: 2px solid var(--violet, #c5afff); outline-offset: 4px; }\n@media (prefers-reduced-motion: reduce) { .ds-outline { transition-duration: .01ms; } }"
+    },
+    {
+      "name": "导航选中项",
+      "kind": "nav",
+      "refersTo": "nav-selected",
+      "description": "以浅紫文字和淡紫背景标识当前工作区。",
+      "html": "<nav aria-label=\"主导航\"><a class=\"ds-nav\" href=\"#practice\" aria-current=\"page\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M10 2h4\"/><path d=\"M12 14v-4\"/><circle cx=\"12\" cy=\"14\" r=\"8\"/></svg><span>速拧练习</span></a></nav>",
+      "css": "/* 当前页保留可见的选中样式，焦点描边独立于选中态。 */\n.ds-nav { display: flex; box-sizing: border-box; align-items: center; gap: 11px; min-height: 46px; padding: 0 13px; border: 1px solid transparent; border-radius: 8px; color: var(--muted, #b2adbf); text-decoration: none; font: 600 15px/1.55 var(--body-font, 'Space Grotesk Variable', 'Microsoft YaHei UI', 'PingFang SC', sans-serif); }\n.ds-nav[aria-current='page'] { color: var(--violet, #c5afff); background: var(--violet-faint, #29223a); border-color: #45365b; }\n.ds-nav:hover { color: var(--text, #f4f0fa); }\n.ds-nav svg { width: 18px; height: 18px; flex: none; }\n.ds-nav:focus-visible { outline: 2px solid var(--violet, #c5afff); outline-offset: 4px; }"
+    },
+    {
+      "name": "蓝牙地址输入框",
+      "kind": "input",
+      "refersTo": "text-field",
+      "description": "保留独立标签和地址格式提示。",
+      "html": "<label class=\"ds-field\"><span>蓝牙 MAC 地址</span><input class=\"ds-field-input\" type=\"text\" placeholder=\"例如 AA:BB:CC:DD:EE:FF\" maxlength=\"17\" spellcheck=\"false\"/></label>",
+      "css": "/* 输入框采用对话框内的深色底和可见标签。 */\n.ds-field { display: block; color: var(--text, #f4f0fa); font: 400 15px/1.55 var(--body-font, 'Space Grotesk Variable', 'Microsoft YaHei UI', 'PingFang SC', sans-serif); }\n.ds-field span { display: block; margin-bottom: 5px; }\n.ds-field-input { box-sizing: border-box; width: 100%; min-height: 44px; padding: 8px 11px; border: 1px solid var(--rule, #34313e); border-radius: 8px; background: var(--surface, #111015); color: inherit; font: inherit; }\n.ds-field-input::placeholder { color: var(--muted, #b2adbf); }\n.ds-field-input:focus-visible { outline: 2px solid var(--violet, #c5afff); outline-offset: 4px; }"
+    },
+    {
+      "name": "训练阶段标签",
+      "kind": "chip",
+      "refersTo": "stage-chip",
+      "description": "用短标签说明本轮的当前阶段。",
+      "html": "<span class=\"ds-chip\" data-stage=\"ready\">就绪</span>",
+      "css": "/* 阶段信息始终带文字，颜色用于辅助辨识。 */\n.ds-chip { padding: 3px 8px; border: 1px solid var(--rule, #34313e); border-radius: 5px; white-space: nowrap; color: var(--muted, #b2adbf); font: 400 12px/1.55 var(--body-font, 'Space Grotesk Variable', 'Microsoft YaHei UI', 'PingFang SC', sans-serif); }\n.ds-chip:is([data-stage='ready'], [data-stage='solving'], [data-stage='complete']) { color: var(--lime, #def67e); border-color: #606a39; background: #272b1b; }\n.ds-chip[data-stage='unsynced'] { color: var(--amber, #ffd397); }"
+    },
+    {
+      "name": "计时面板",
+      "kind": "card",
+      "refersTo": "timing-panel",
+      "description": "用等宽数字显示本轮时间，细线分隔次数和转速。",
+      "html": "<section class=\"ds-time\"><div class=\"ds-time-heading\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M10 2h4\"/><path d=\"M12 14v-4\"/><circle cx=\"12\" cy=\"14\" r=\"8\"/></svg><h2>还原计时</h2></div><div class=\"ds-time-value\">08.32</div><div class=\"ds-time-stats\"><div><span>转动</span><strong>51</strong></div><div><span>平均转速</span><strong>6.13</strong></div></div></section>",
+      "css": "/* 计时数字居中，底部两列沿分隔线对齐。 */\n.ds-time { padding: 16px; border: 1px solid var(--rule, #34313e); border-radius: 13px; background: var(--panel, #1a1920); color: var(--text, #f4f0fa); font: 400 15px/1.55 var(--body-font, 'Space Grotesk Variable', 'Microsoft YaHei UI', 'PingFang SC', sans-serif); }\n.ds-time-heading { display: flex; align-items: center; min-height: 24px; gap: 9px; }\n.ds-time-heading svg { width: 17px; height: 17px; color: var(--violet, #c5afff); }\n.ds-time-heading h2 { margin: 0; font-size: 15px; font-weight: 750; }\n.ds-time-value { padding: 6px 0 13px; text-align: center; font: 700 clamp(55px, 6.7vw, 96px)/.99 var(--figure-font, 'Barlow Condensed', 'Space Grotesk Variable', sans-serif); font-variant-numeric: tabular-nums; letter-spacing: -.025em; }\n.ds-time-stats { display: grid; grid-template-columns: repeat(2, 1fr); border-top: 1px solid var(--rule, #34313e); }\n.ds-time-stats > div { display: flex; flex-direction: column; gap: 2px; padding-top: 9px; }\n.ds-time-stats > div + div { padding-left: 14px; border-left: 1px solid var(--rule, #34313e); }\n.ds-time-stats span { color: var(--muted, #b2adbf); font-size: 12px; }\n.ds-time-stats strong { font-size: 16px; font-weight: 600; font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "name": "三维魔方舞台",
+      "kind": "custom",
+      "description": "以细方格、中心光晕和固定视角呈现三维魔方。",
+      "html": "<div class=\"ds-stage\" role=\"img\" aria-label=\"三维魔方舞台预览\"><div class=\"ds-cube-shadow\"></div><div class=\"ds-cube\"><div class=\"ds-cube-face ds-cube-face-f\"><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span></div><div class=\"ds-cube-face ds-cube-face-b\"><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span></div><div class=\"ds-cube-face ds-cube-face-r\"><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span></div><div class=\"ds-cube-face ds-cube-face-l\"><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span></div><div class=\"ds-cube-face ds-cube-face-u\"><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span></div><div class=\"ds-cube-face ds-cube-face-d\"><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span><span class=\"ds-sticker\"></span></div></div></div>",
+      "css": "/* 保留源舞台的细方格、六面几何与贴片明暗。预览中的立方体使用固定视角。 */\n.ds-stage { --ds-cube-size: 112px; position: relative; display: grid; place-items: center; min-height: 245px; isolation: isolate; overflow: hidden; perspective: 900px; border: 1px solid var(--rule, #34313e); border-radius: 13px; background-color: #17151f; background-image: radial-gradient(ellipse at 50% 43%, #292238 0%, transparent 70%), linear-gradient(#8170a316 1px, transparent 1px), linear-gradient(90deg, #8170a316 1px, transparent 1px); background-size: auto, 27px 27px, 27px 27px; }\n.ds-cube-shadow { position: absolute; top: calc(50% + var(--ds-cube-size) * .68); width: calc(var(--ds-cube-size) * 1.42); height: 55px; border-radius: 50%; background: #08060c; filter: blur(19px); opacity: .72; }\n.ds-cube { position: relative; width: var(--ds-cube-size); height: var(--ds-cube-size); margin-top: -17px; transform-style: preserve-3d; transform: rotateX(-27deg) rotateY(-36deg); }\n.ds-cube-face { display: grid; position: absolute; inset: 0; grid-template: repeat(3, 1fr) / repeat(3, 1fr); gap: 4px; padding: 5px; border: 1px solid #3d3943; border-radius: 7px; background: #131217; backface-visibility: hidden; }\n.ds-cube-face-f { transform: translateZ(calc(var(--ds-cube-size) / 2)); --ds-sticker-color: #63dfab; --ds-sticker-shade: .98; }\n.ds-cube-face-b { transform: rotateY(180deg) translateZ(calc(var(--ds-cube-size) / 2)); --ds-sticker-color: #6d9cf8; --ds-sticker-shade: .8; }\n.ds-cube-face-r { transform: rotateY(90deg) translateZ(calc(var(--ds-cube-size) / 2)); --ds-sticker-color: #fa686e; --ds-sticker-shade: .85; }\n.ds-cube-face-l { transform: rotateY(-90deg) translateZ(calc(var(--ds-cube-size) / 2)); --ds-sticker-color: #fc9a57; --ds-sticker-shade: .86; }\n.ds-cube-face-u { transform: rotateX(90deg) translateZ(calc(var(--ds-cube-size) / 2)); --ds-sticker-color: #f7efea; --ds-sticker-shade: 1.07; }\n.ds-cube-face-d { transform: rotateX(-90deg) translateZ(calc(var(--ds-cube-size) / 2)); --ds-sticker-color: #f2da5e; --ds-sticker-shade: .73; }\n.ds-sticker { border-radius: 6px; background-color: var(--ds-sticker-color); background-image: linear-gradient(145deg, #ffffff30, transparent 56%, #0b071a25); filter: brightness(var(--ds-sticker-shade)); box-shadow: inset 0 1px 1px #ffffff6b, inset 0 -1px 1px #11111154; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "速拧成绩单",
+    "overview": "石墨底色和细分隔线勾勒出成绩单的结构。三维魔方呈现当前状态，计时读数用高对比的大号数字承接一轮还原的节奏。",
+    "keyCharacteristics": [
+      "低眩光石墨界面配浅紫连接控件和导航选中态。",
+      "酸绿色标出当前训练动作和训练进度。",
+      "魔方和计时占据主要视觉位置，成绩信息沿细线对齐。"
+    ],
+    "rules": [],
+    "dos": [
+      "Do 让计时数字和立方体保持首要视觉位置。",
+      "Do 保留设备、阶段和当前步的文字信息。"
+    ],
+    "donts": [
+      "Don't 将魔方贴片色用作界面状态色。"
+    ]
+  }
+}
