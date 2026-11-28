@@ -1,0 +1,68 @@
+name: 发布在线试玩
+
+# 主分支更新后自动发布，也可从 Actions 手动重新部署。
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+# 同一时间只执行一次部署，避免并行发布互相覆盖。
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: 测试并构建
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - name: 检出源码
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: 设置 Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          cache: npm
+      - name: 读取 GitHub Pages 信息
+        id: pages
+        uses: actions/configure-pages@v5
+      - name: 安装依赖
+        # npm 可能将 GitHub 依赖规范化为 SSH 地址，公开依赖通过 HTTPS 拉取。
+        run: |
+          git config --global url."https://github.com/".insteadOf "ssh://git@github.com/"
+          npm ci
+      - name: 运行测试
+        run: npm test
+      # Pages 的项目站点位于仓库子路径，脚本、样式和 Worker 使用同一前缀。
+      - name: 构建试玩版
+        env:
+          PAGES_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+        run: npm run build -- --base="${PAGES_BASE_PATH%/}/"
+      # 公开站点只接收构建目录。
+      - name: 上传静态文件
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+
+  deploy:
+    name: 部署到 GitHub Pages
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    # 只有部署任务具备发布权限。
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: 发布站点
+        id: deployment
+        uses: actions/deploy-pages@v4

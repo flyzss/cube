@@ -2,6 +2,8 @@
 
 跨品牌三阶智能魔方的 Web 原型。可以连接实体魔方，也可以用虚拟魔方练习。成绩与回放保存在当前浏览器。
 
+**[在线试玩小哇魔方天梯榜](https://flyzss.github.io/cube/#practice)**。打开即可用虚拟魔方练习。连接实体魔方需使用支持 Web Bluetooth 的浏览器。
+
 - 作者 · 清河县翼程软件开发工作室张书朔
 - 作者网站 · [hbycrj.com](https://hbycrj.com/)
 - 项目源码 · [GitHub](https://github.com/flyzss/cube)
