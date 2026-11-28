@@ -1,6 +1,15 @@
 {
-  "name": "fangcun-cube-studio",
+  "name": "xiaowa-cube-ladder",
   "version": "0.1.0",
+  "description": "小哇魔方天梯榜 · 三阶魔方练习、计时与回放",
+  "author": {
+    "name": "清河县翼程软件开发工作室张书朔",
+    "url": "https://hbycrj.com/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/flyzss/cube.git"
+  },
   "private": true,
   "type": "module",
   "scripts": {

@@ -39,7 +39,6 @@ a, button { -webkit-tap-highlight-color: transparent; }
 /* 固定三段横向对齐关系，窄屏将导航移到标题栏下方。 */
 .app-header { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 72px; padding: 10px 32px 10px 28px; border-bottom: 1px solid var(--rule); background: var(--panel-deep); }
 .wordmark { display: inline-flex; align-items: center; gap: 11px; white-space: nowrap; font-size: 20px; font-weight: 700; letter-spacing: -.035em; }
-.wordmark-divider { padding: 0 5px; color: var(--violet); font-family: var(--figure-font); }
 .brand-icon { display: grid; width: 35px; height: 35px; place-items: center; border-radius: 10px; background: var(--violet); color: var(--ink); }
 .brand-icon svg { width: 23px; height: 23px; }
 .header-actions, .header-status, .arena-header > span { display: flex; align-items: center; gap: 10px; }
@@ -59,8 +58,32 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .sidebar-note { display: flex; align-items: center; gap: 10px; padding: 14px 10px 0; border-top: 1px solid var(--rule); font-size: 12px; color: var(--muted); }
 .sidebar-mark { color: var(--violet); font: 700 19px/1 var(--figure-font); }
 
-#workspace { padding: 33px 38px 42px; min-width: 0; }
-.view { max-width: 1210px; margin-inline: auto; }
+#workspace { display: grid; grid-template-rows: 1fr auto; padding: 33px 38px 42px; min-width: 0; }
+.view, .app-footer { width: 100%; max-width: 1210px; min-width: 0; margin-inline: auto; }
+/* 署名随内容对齐，短页面底部保留入口，窄屏上链接可以换行。 */
+.app-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0 16px;
+  margin-top: 24px;
+  padding-top: 6px;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: 13px;
+}
+.app-footer p { padding-block: 8px; }
+.app-footer-links { display: flex; flex-wrap: wrap; gap: 0 16px; }
+.app-footer a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--violet);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.app-footer a:hover { color: var(--text); }
 .page-head { display: flex; justify-content: space-between; align-items: center; gap: 20px; margin-bottom: 24px; }
 .practice-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; flex: none; }
 .page-head h1 { font-size: clamp(30px, 4vw, 43px); font-weight: 750; line-height: 1.22; letter-spacing: -.035em; }
@@ -151,6 +174,7 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .scramble-guide { display: grid; grid-template-columns: minmax(0, 1fr) minmax(96px, 38%); column-gap: 9px; align-items: center; margin-block: 10px 12px; padding: 10px 11px; border: 1px solid var(--rule); border-radius: 8px; background: var(--panel-deep); }
 .guide-instruction { min-width: 0; }
 .guide-step, .guide-center, .guide-grip { color: var(--muted); font-size: 12px; }
+.guide-motion-hint { margin-top: 3px; font-size: 12px; color: var(--text); }
 .scramble-guide[data-correcting='true'] .guide-step, .scramble-guide[data-correcting='true'] .guide-symbol { color: var(--amber); }
 .guide-action { display: flex; align-items: center; flex-wrap: wrap; gap: 2px 8px; margin-block: 2px 3px; }
 .guide-symbol { color: var(--lime); font: 700 33px/1 var(--figure-font); }
@@ -160,13 +184,9 @@ a, button { -webkit-tap-highlight-color: transparent; }
 #guide-turn-icon svg { width: 15px; height: 15px; }
 .guide-scene { --cube-size: 66px; display: grid; min-height: 108px; place-items: center; perspective: 540px; }
 .guide-cube { margin-top: 0; }
-/* 仅标亮当前面；其余贴纸仍保留颜色，便于辨认相邻面。 */
-.guide-cube[data-guide-face='U'] .face-U .sticker,
-.guide-cube[data-guide-face='R'] .face-R .sticker,
-.guide-cube[data-guide-face='F'] .face-F .sticker,
-.guide-cube[data-guide-face='D'] .face-D .sticker,
-.guide-cube[data-guide-face='L'] .face-L .sticker,
-.guide-cube[data-guide-face='B'] .face-B .sticker { outline: 1px solid #f7f4ff; outline-offset: -1px; }
+/* 高亮随小方块一起转动。保持参考的两层颜色可辨，空间位置更容易比较。 */
+.guide-cube .cubie:not([data-highlighted]) .sticker { filter: brightness(calc(var(--shade, .98) * .68)); }
+.guide-cube [data-highlighted] .sticker { outline: 1px solid var(--lime); outline-offset: -1px; }
 .guide-grip, .guide-controls { grid-column: 1 / -1; }
 .guide-grip { margin-block: 2px 8px; }
 .guide-controls { display: flex; flex-wrap: wrap; gap: 7px; }
@@ -211,7 +231,8 @@ dialog input::placeholder { color: var(--muted); }
   .move-keys { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 @media (max-width: 900px) {
-  .app-layout { grid-template-columns: minmax(0, 1fr); }
+  /* 顶部导航只占实际高度，工作区填满剩余空间，让短页面的页脚贴近底部。 */
+  .app-layout { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr; }
   .sidebar { padding: 8px 22px; border-right: 0; border-bottom: 1px solid var(--rule); }
   .nav { grid-template-columns: repeat(3, max-content); }
   .sidebar-note { display: none; }
@@ -219,6 +240,7 @@ dialog input::placeholder { color: var(--muted); }
 }
 @media (max-width: 650px) {
   .app-header { min-height: 62px; padding: 8px 14px; }
+  .app-layout { min-height: calc(100vh - 62px); }
   .wordmark { font-size: 17px; gap: 7px; }
   .brand-icon { width: 30px; height: 30px; }
   .brand-icon svg { width: 19px; height: 19px; }

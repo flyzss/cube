@@ -11,7 +11,7 @@ import { byId, icon, mountView } from './view.ts';
 import type { SmartCubeConnection, SmartCubeEvent, SmartCubeMoveEvent } from 'smartcube-web-bluetooth';
 
 mountView(byId('app'));
-const draw = cubeView(byId('scene'), byId('cube'));
+const { draw } = cubeView(byId('scene'), byId('cube'));
 const showScrambleGuide = scrambleGuideView();
 const storageKey = 'fangcun-solves-v1';
 const maxRecords = 150;

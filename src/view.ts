@@ -26,8 +26,8 @@ export function icon(name: keyof typeof icons): string {
 export function mountView(root: HTMLElement): void {
   root.innerHTML = `
     <header class="app-header">
-      <a class="wordmark" href="#practice" aria-label="方寸练习室首页">
-        <span class="brand-icon">${icon('box')}</span><span>方寸<span class="wordmark-divider">/</span>练习室</span>
+      <a class="wordmark" href="#practice" aria-label="小哇魔方天梯榜首页">
+        <span class="brand-icon">${icon('box')}</span><span>小哇魔方天梯榜</span>
       </a>
       <div class="header-actions">
         <span class="header-status"><span class="status-dot" id="connection-dot"></span><span id="header-device">虚拟模式</span></span>
@@ -105,9 +105,10 @@ export function mountView(root: HTMLElement): void {
                     <div class="guide-action"><span id="guide-symbol" class="guide-symbol"></span><strong id="guide-face"></strong></div>
                     <p class="guide-direction"><span id="guide-turn-icon"></span><span id="guide-direction"></span></p>
                     <p id="guide-center" class="guide-center"></p>
+                    <p id="guide-motion-hint" class="guide-motion-hint"></p>
                   </div>
                   <div id="guide-scene" class="guide-scene" aria-hidden="true"><div id="guide-cube" class="cube guide-cube"></div></div>
-                  <p class="guide-grip">白色朝上、绿色朝前。正对要转的面判断顺逆。</p>
+                  <p class="guide-grip">保持白色朝上、绿色朝前。正对要转的面判断顺逆。</p>
                   <div class="guide-controls">
                     <button id="guide-repeat" class="button button-outline">${icon('rotate')}<span id="guide-repeat-label">重播示范</span></button>
                     <button id="guide-follow" class="button button-outline">跟着转</button>
@@ -148,6 +149,14 @@ export function mountView(root: HTMLElement): void {
             <a class="text-button" href="https://github.com/poliva/smartcube-web-bluetooth#supported-smart-cubes" target="_blank" rel="noopener noreferrer">查看上游清单${icon('arrow')}</a>
           </section>
         </section>
+        <!-- 页脚由各视图共用，切换页面时仍可找到作者、官网和项目源码。 -->
+        <footer class="app-footer" role="contentinfo" aria-label="项目署名">
+          <p>作者 · 清河县翼程软件开发工作室张书朔</p>
+          <div class="app-footer-links">
+            <a href="https://hbycrj.com/" target="_blank" rel="noopener noreferrer">hbycrj.com</a>
+            <a href="https://github.com/flyzss/cube" target="_blank" rel="noopener noreferrer">项目源码</a>
+          </div>
+        </footer>
       </main>
     </div>
     <dialog id="mac-dialog" aria-labelledby="mac-title">

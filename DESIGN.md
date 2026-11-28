@@ -1,5 +1,5 @@
 ---
-name: 方寸练习室
+name: 小哇魔方天梯榜
 description: 以成绩单为线索的三阶魔方练习工具。
 colors:
   primary: "#def67e"
@@ -93,7 +93,7 @@ components:
     padding: "{spacing.panel-padding}"
 ---
 
-# 方寸练习室设计系统
+# 小哇魔方天梯榜设计系统
 
 ## Overview
 

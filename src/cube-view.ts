@@ -1,4 +1,4 @@
-import { cubeGeometry, faces, layerRotation, solved, turn, type Move } from './cube.ts';
+import { cubeGeometry, faces, layerRotation, solved, turn, type Face, type Move } from './cube.ts';
 import { byId } from './view.ts';
 
 interface TurnFrame {
@@ -34,7 +34,7 @@ function bindOrbit(scene: HTMLElement, cube: HTMLElement): void {
 }
 
 /** 从贴纸坐标生成实体小方块，给被转开的切面保留深色内壁。 */
-export function cubeView(scene: HTMLElement, cube: HTMLElement, mode: 'live' | 'guide' = 'live'): (state: string, move?: Move) => void {
+export function cubeView(scene: HTMLElement, cube: HTMLElement, mode: 'live' | 'guide' = 'live') {
   const layer = document.createElement('div');
   layer.className = 'turn-layer';
   const stickers: HTMLElement[] = [];
@@ -124,7 +124,7 @@ export function cubeView(scene: HTMLElement, cube: HTMLElement, mode: 'live' | '
   reducedMotion.addEventListener('change', () => { if (reducedMotion.matches) settle(target); });
   document.addEventListener('visibilitychange', () => { if (document.hidden) settle(target); });
 
-  return (state, move) => {
+  function draw(state: string, move?: Move): void {
     if (state === target) {
       // 用户跟上示范动作时，新的起始状态可能正是上一段动画尚未到达的目标。
       if (mode === 'guide' && !move && active) settle(state);
@@ -141,5 +141,13 @@ export function cubeView(scene: HTMLElement, cube: HTMLElement, mode: 'live' | '
     target = state;
     pending.push({ move, state });
     animateNext();
-  };
+  }
+
+  /** 用和切层动画相同的坐标标记整层，背面也能从相邻面的贴纸上看见。 */
+  function highlightLayer(face: Face): void {
+    const { contains } = layerRotation(face);
+    for (const { block, position } of cubies) block.toggleAttribute('data-highlighted', contains(position));
+  }
+
+  return { draw, highlightLayer };
 }

@@ -1,6 +1,6 @@
 <!-- impeccable:product-schema 1 -->
 
-# 方寸练习室
+# 小哇魔方天梯榜
 
 ## Platform
 
@@ -20,10 +20,14 @@ web
 
 ## Capabilities and Constraints
 
-原型优先验证浏览器蓝牙接入和还原记录。型号兼容还需实物验证。名称为本轮暂定名。
+原型优先验证浏览器蓝牙接入和还原记录。型号兼容还需实物验证。
 
 ## Product Principles
 
 - 连接和同步状态始终清楚可见。
 - 成绩须来自一次连续且可复盘的还原。
 - 每种设备按实际提供的能力工作。
+
+## Project Attribution
+
+作者为清河县翼程软件开发工作室张书朔。作者网站为 [hbycrj.com](https://hbycrj.com/)。
